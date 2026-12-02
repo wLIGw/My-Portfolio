@@ -14,6 +14,7 @@ import Contacts from "./pages/ContactsPage";
 import ReviewPage from "./pages/ReviewPage";
 import ScrollToTop from "./components/ScrollToTop/ScrollToTop";
 import ScrollPadding from "./components/ScrollPadding/ScrollPadding";
+import Snowfall from "./components/Snowfall/Snowfall";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
       <Header />
 
       <main className="page">
+        <Snowfall />
         <ScrollToTop />
         <Routes>
           <Route path="/" element={<Home />} />        
